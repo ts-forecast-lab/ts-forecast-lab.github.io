@@ -4,11 +4,15 @@ The [MIT License](LICENSE) covers the original software and software documentati
 
 ## Demo software and external code
 
-The notebook bundles five univariate and thirteen multivariate Python files from the [benchmark repository](https://anonymous.4open.science/r/TimeSeriesForecasting-8ECE/) and verifies their hashes before use. These include implementations from [TFB](https://github.com/decisionintelligence/TFB) and [Time-Series-Library](https://github.com/thuml/Time-Series-Library). See the upstream MIT notices below. For the panel attention layer, see also [Informer2020](https://github.com/zhouhaoyi/Informer2020) and the [Apache License 2.0](LICENSES/Apache-2.0.txt). The N-BEATS loss utility in the full benchmark is outside the notebook's file list.
+The notebook bundles five univariate and fourteen multivariate Python files from the [benchmark repository](https://anonymous.4open.science/r/TimeSeriesForecasting-8ECE/) and verifies their hashes before use. These include implementations from [TFB](https://github.com/decisionintelligence/TFB) and [Time-Series-Library](https://github.com/thuml/Time-Series-Library). See the upstream MIT notices below. For the panel attention layer, see also [Informer2020](https://github.com/zhouhaoyi/Informer2020) and the [Apache License 2.0](LICENSES/Apache-2.0.txt). The N-BEATS loss utility in the full benchmark is outside the notebook's file list.
+
+### TS-PCA
+
+The fixed-parameter TS-PCA adapter includes the unmodified PCA4TS 0.1 R sources `segmentTS` and `permutationMax` by Jinyuan Chang, Bin Guo and Qiwei Yao, distributed under [GNU GPL version 2](LICENSES/GPL-2.txt). The notebook includes their source, notices and license. These R functions run in Rscript. The benchmark adapter SHA-256 is `e07ec8ec1bfd74a87911405d8ac698d0c2093a2197c365ef73528f88c6649736`.
 
 ## Sample data
 
-Selected records from the Monash Time Series Forecasting Archive by Rakshitha Godahewa, Christoph Bergmeir, Geoff Webb, Rob Hyndman and Pablo Montero-Manso are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The demo selects series, preserves observation order and values and uses a step index for CSV exports. NN5 uses the filled version and two of 111 channels.
+Selected records from the Monash Time Series Forecasting Archive by Rakshitha Godahewa, Christoph Bergmeir, Geoff Webb, Rob Hyndman and Pablo Montero-Manso are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The demo selects series, preserves observation order and values and uses a step index for CSV exports. NN5 uses the filled version and the first three of 111 channels.
 
 - [M4 Hourly](https://doi.org/10.5281/zenodo.4656589), [M4 Weekly](https://doi.org/10.5281/zenodo.4656522) and [M4 Quarterly](https://doi.org/10.5281/zenodo.4656410)
 - [Tourism Monthly](https://doi.org/10.5281/zenodo.4656096)
