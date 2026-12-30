@@ -12,7 +12,7 @@ The software license excludes the manuscript, data, benchmark records, third-par
 
 ## Run a comparison
 
-[Download all 96 TS-PCA results](TS-PCA.csv) from Tables D.1 and D.2. Each row reports the normalized MAE and MSE to three decimals for a full dataset and forecast horizon. The `svd` flag marks the truncated SVD branch. The example below uses a three-channel subset of NN5.
+The multivariate tables cover 24 datasets and four forecast horizons. Select a metric to rank all 12 methods, then choose **Export results** to download the comparison.
 
 | Task | Try the example | Use your own CSV |
 | --- | --- | --- |
@@ -24,7 +24,7 @@ The software license excludes the manuscript, data, benchmark records, third-par
 3. Click **Run**. The first run installs dependencies and may download model weights. Check the number of completed methods and read any warnings before comparing errors.
 4. Open the downloaded JSON with **Open run JSON** on the website to review the predictions, scores and charts. The file includes input observations. Keep it private if your data are sensitive.
 
-**TS-PCA requires three or more varying channels.** On a two-column panel, Colab offers the other 11 methods. The NN5 example uses T1–T3. The fixed-parameter TS-PCA adapter fits on days 1–632 of this example. It keeps its transformation, groups, orders and coefficients fixed and updates only the observed lags. The [paper tables](https://ts-forecast-lab.github.io/?panel=NN5) report the full 111-channel panel. The [three-channel example](https://ts-forecast-lab.github.io/?series=nn5&view=examples) uses the quick settings.
+The [NN5 paper results](https://ts-forecast-lab.github.io/?panel=NN5) cover all 111 channels. The [three-channel example](https://ts-forecast-lab.github.io/?series=nn5&view=examples) uses T1–T3 with the quick settings. For your own CSV, choose at least three varying channels to run all 12 methods. With two channels, Colab offers 11 methods because TS-PCA needs three.
 
 **Preview CSV** runs Seasonal Naive or the VAR (TFB) reference locally. A CSV selected in Colab is processed in your Google runtime. The default quick runs use one final forecast origin and three epochs for trainable networks. For the full paper protocol, use the benchmark repository above.
 
